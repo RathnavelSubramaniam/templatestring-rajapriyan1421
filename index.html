@@ -1,1 +1,36 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Template Literal Example</title></head><body><h2>Template Literal Example</h2><label>Name:</label><input type="text" id="name"><br><br><label>Age:</label><input type="number" id="age"><br><br><button onclick="displayMessage()">Show Message</button><h3 id="result"></h3><script src="script.js"></script></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Odd or Even using Arrow Function</title>
+</head>
+<body>
+
+    <h2>Odd or Even Checker</h2>
+
+    <label>Enter a Number:</label>
+    <input type="number" id="number">
+
+    <button onclick="checkNumber()">Check</button>
+
+    <h3 id="result"></h3>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+[31/07, 11:07] +91 97905 16829: // Arrow function to check odd or even
+const isOddOrEven = (num) => {
+    if(num % 2 === 0) {
+        return "Even";
+    } else {
+        return "Odd";
+    }
+};
+
+// Function to display the result
+function checkNumber() {
+    const number = Number(document.getElementById("number").value);
+    const result = isOddOrEven(number);
+    document.getElementById("result").innerHTML = `The number ${number} is ${result}.`;
+}
